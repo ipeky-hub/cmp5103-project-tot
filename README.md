@@ -11,7 +11,7 @@ This course project aims to test the Tree of Thoughts (Yao et al., 2023) with th
 ### Changes inside `models.py`
 1.**Model Replacement:** Local Qwen2.5 Instruct model (size chosen with `model`, default 7B) instead of the OpenAI API.
 2. **Environment Adaptation:** The codebase was adapted to run directly on **Google Colab** without requiring local installation (`setup.py`).
-3. **Parameter Testing:** Different outputs were evaluated by varying `temperature` and ToT-specific branching parameters to test the model's outputs.
+3. **Parameter Testing:** Different outputs were evaluated by varying `temperature` and other run.py parameters to test the outputs.
 
 ## How to Run
 1. Open the `.ipynb` file in the repository with **Google Colab**.
